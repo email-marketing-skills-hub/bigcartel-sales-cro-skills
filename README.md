@@ -6,7 +6,7 @@
 
 Ten practical skills for Big Cartel shop owners, independent makers and the people helping them improve conversion. Start with a public shop URL or redacted screenshots. Get a short, prioritized audit and practical drafts for product pages, mobile navigation, shipping, checkout, drops, discounts, email signup and measurement. Useful with a small catalog or limited traffic.
 
-If these skills were useful, please give this repo a star ⭐.
+**If these skills were useful, please give this repo a star ⭐.**
 
 ## Try it
 
@@ -34,4 +34,4 @@ This is an independent instruction-only pack from Automations.app, published by 
 
 [MIT License](LICENSE)
 
-If these skills were useful, please give this repo a star ⭐.
+**If these skills were useful, please give this repo a star ⭐.**
