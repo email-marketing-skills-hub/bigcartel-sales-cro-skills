@@ -1,6 +1,6 @@
 # BigCartel Sales & CRO Skills - Automations.app
 
-[![Big Cartel storefront and sales icon](.claude-plugin/icon.png)](https://automations.app/)
+![Big Cartel Sales & CRO Skills from Automations.app. 10 agent skills.](assets/cover.svg)
 
 [Automations.app](https://automations.app/) · [Poptin for Big Cartel](https://help.poptin.com/en/article/how-to-install-poptin-on-big-cartel-6u3t9e/) · [MIT License](LICENSE)
 
