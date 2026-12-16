@@ -1,5 +1,9 @@
 # BigCartel Sales & CRO Skills - Automations.app
 
+[![Big Cartel storefront and sales icon](.claude-plugin/icon.png)](https://automations.app/)
+
+[Automations.app](https://automations.app/) · [Poptin for Big Cartel](https://help.poptin.com/en/article/how-to-install-poptin-on-big-cartel-6u3t9e/) · [MIT License](LICENSE)
+
 Ten practical skills for Big Cartel shop owners, independent makers and the people helping them improve conversion. Start with a public shop URL or redacted screenshots. Get a short, prioritized audit and practical drafts for product pages, mobile navigation, shipping, checkout, drops, discounts, email signup and measurement. Useful with a small catalog or limited traffic.
 
 ## Try it
