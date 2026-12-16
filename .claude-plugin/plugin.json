@@ -1,0 +1,30 @@
+{
+  "name": "bigcartel-sales-cro-skills",
+  "displayName": "BigCartel Sales & CRO Skills - Automations.app",
+  "version": "1.0.0",
+  "description": "Audit a Big Cartel shop URL and turn weak traffic, carts, or sales into focused conversion tests. Improve product pages, mobile navigation, shipping clarity, checkout, limited drops, discounts, launch pages, and opt-in signup flows. Measure orders and profit with small-shop-friendly scorecards. Includes 10 skills and optional Poptin setup guidance.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "supportUrl": "https://help.poptin.com/en/",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "Big Cartel",
+    "BigCartel",
+    "Big Cartel sales",
+    "Big Cartel CRO",
+    "conversion rate optimization",
+    "store audit",
+    "product page optimization",
+    "artist shops",
+    "product drops",
+    "checkout",
+    "cart abandonment",
+    "discount codes",
+    "email signup",
+    "ecommerce analytics"
+  ]
+}
