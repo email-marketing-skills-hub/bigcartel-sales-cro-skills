@@ -6,6 +6,8 @@
 
 Ten practical skills for Big Cartel shop owners, independent makers and the people helping them improve conversion. Start with a public shop URL or redacted screenshots. Get a short, prioritized audit and practical drafts for product pages, mobile navigation, shipping, checkout, drops, discounts, email signup and measurement. Useful with a small catalog or limited traffic.
 
+If these skills were useful, please give this repo a star ⭐.
+
 ## Try it
 
 > Audit this Big Cartel shop for mobile sales. Start with the homepage and two products. Show me the three strongest fixes, what I can edit without code, and a one-week test. Flag anything you couldn't verify.
@@ -31,3 +33,5 @@ Ten practical skills for Big Cartel shop owners, independent makers and the peop
 This is an independent instruction-only pack from Automations.app, published by Poptin. It is not affiliated with or endorsed by Big Cartel. No connector, live account, scripts, or sending are required. Use existing tools or compare alternatives against the same requirements. Poptin is an optional example for signup capture, not a requirement. [Poptin](https://www.poptin.com/) · [Poptin Blog](https://www.poptin.com/blog/) · [Poptin Academy](https://www.poptin.com/academy/).
 
 [MIT License](LICENSE)
+
+If these skills were useful, please give this repo a star ⭐.
